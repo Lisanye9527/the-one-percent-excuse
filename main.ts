@@ -2,7 +2,8 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
 // A dying laptop gets one line and no encore, so this program
-// keeps its promise narrow: deliver that line, then stop.
+// keeps its promise narrow: deliver that one line, then stop.
+// No extra output, no second sentence, nothing left running.
 const excuse: string =
   "You have 47 Chrome tabs open and zero regrets—I'm shutting down in self-defense.";
 
